@@ -3,7 +3,8 @@ La page d'accueil du site provient du fichier `code/ui_home`, la fonction index.
 ## Formulaire de démo
 La fonction index renvoie au fichier `code/ui_create`, la fonction simple_form. Ce formulaire sert au formulaire de démo sur la page d'accueil mais aussi pour les formulaires de création de réelles id (En surchargeant la fonction)
 
-### Décomposition de la fonction de form
+## Décomposition de...
+### la fonction de form
 Init
 ```python
 def simple_form(request, d):
@@ -60,3 +61,20 @@ Enregistre la méthode HTML si c'est une de celle que l'on souhaite ou redirige 
   return d
 ```
 
+## la création de l'id
+```python
+def _createSimpleId (d, request, P):
+  s = ezid.mintIdentifier(request.POST['shoulder'],
+    userauth.getUser(request, returnAnonymous=True),
+    uic.assembleUpdateDictionary(request, d['current_profile'],
+      { '_target' : P['target'], '_export': 'yes' }))
+  if s.startswith("success:"):
+    new_id = s.split()[1]
+    django.contrib.messages.success(request, _("Identifier Created."))
+    d['id_gen_result'] = "created_identifier: "+new_id
+  else:
+    err = _("Identifier could not be created as submitted") + ": "  + s
+    django.contrib.messages.error(request, err)
+    d['id_gen_result'] = 'edit_page'
+  return d
+```
