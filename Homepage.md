@@ -13,7 +13,7 @@ def simple_form(request, d):
   'edit_page' or 'created_identifier: <new_id>'. If process is as expected, also includes 
   a form object containing posted data and any related errors. """
 ```
-Set la bonne méthode HTML ou redirige vers un 4xx.
+Enregistre la méthode HTML si c'est une de celle que l'on souhaite ou redirige vers un 4xx.
 ```python
   if request.method == "GET":
     REQUEST = request.GET
@@ -35,7 +35,8 @@ Set la bonne méthode HTML ou redirige vers un 4xx.
       d['current_profile'] = metadata.getProfile('datacite')
     else:
       d['current_profile'] = metadata.getProfile('erc')
-      
+```
+```python
   if "form_placeholder" not in d: d['form_placeholder'] = None
   if request.method == "GET":
     # Begin ID Creation (empty form)
