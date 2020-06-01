@@ -1,5 +1,3 @@
-# Incipit / EZID
-
 Wiki sur le projet Incipit dérivant de EZID du CDL.
 
 Le wiki sert à essayer de comprendre et mettre "sur papier" les infos sur le repo.
