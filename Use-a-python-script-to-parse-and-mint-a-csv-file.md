@@ -74,3 +74,5 @@ CSV   :
 
 Mapping : 
 `datacite.creator = $1, $2`
+
+Datacite contains a lot more value that can be used but I haven't been able to explore them all yet!
