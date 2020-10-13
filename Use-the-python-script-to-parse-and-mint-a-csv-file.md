@@ -39,11 +39,27 @@ http://example5.com, Daniel Smith , An example of Minting CSVs Volume 5, 2020
 ```
 To mint this data to Incipit, the mapping file should be the following:
 ```
-profile = erc
+_profile = erc
 _target = $1
 erc.who = $2
 erc.what = $3
 erc.when = $4
 ```
 ### Profile Datacite
-*Not Currently Working*
+DataCite is a bit more complex, but here's a simple case:
+```
+"Smith, John",This is Data 1,Incipit,2020,Text,https://example.org
+"Smith, John",This is Data 2,Incipit,2020,Text,https://example.org
+"Smith, John",This is Data 3,Incipit,2020,Text,https://example.org
+"Smith, John",This is Data 4,Incipit,2020,Text,https://example.org
+"Smith, John",This is Data 5,Incipit,2020,Text,https://example.org
+```
+```
+_profile = datacite
+datacite.creator = $1
+datacite.title = $2
+datacite.publisher = $3
+datacite.publicationyear = $4
+datacite.resourcetype = $5
+_target = $6
+```
