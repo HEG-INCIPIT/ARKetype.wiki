@@ -14,7 +14,11 @@ python batch-register.py -c <USER> -s <SHOULDER> <OPERATION> <MAPPING> <CSV>
 
 -s \<SHOULDER\>: The shoulder you want to mint on, for example: ark:/99999/def32
 
-\<OPERATION\>: create, mint or update
+\<OPERATION\>: create, mint or update 
+
+*In the following examples, I'll be using the **mint** operation as a basis.*
+
+*Create and update requires a column with the _id (the identifiers created, i.e.: ark:/99999/dd20dfei23h) otherwise it won't work.*
 
 \<MAPPING\>: Path to the mapping file
 
