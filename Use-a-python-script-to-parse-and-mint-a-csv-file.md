@@ -27,7 +27,7 @@ python batch-register.py -c apitest -s ark:/99999/dd20 mint /path/to/my/mapping/
 ## Mapping file
 The mapping file can currently gets 2 profile, ERC (the one by default when using ARKs) or Datacite (the one used by DOIs)
 
-Please note that the example cannot be used because the URL aren't valid ones!
+⚠  Please note that the example cannot be used because the URL aren't valid ones!
 ### Profile ERC
 This profile requires 4 values, other can be added but won't show up!
 
@@ -75,4 +75,4 @@ CSV   :
 Mapping : 
 `datacite.creator = $1, $2`
 
-Datacite contains a lot more value that can be used but I haven't been able to explore them all yet!
+⚠ Datacite contains a lot more value that can be used but I haven't been able to explore them all yet!
