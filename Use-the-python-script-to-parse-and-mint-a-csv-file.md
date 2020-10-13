@@ -26,6 +26,8 @@ python batch-register.py -c apitest -s ark:/99999/dd20 mint /path/to/my/mapping/
 ```
 ## Mapping file
 The mapping file can currently gets 2 profile, ERC (the one by default when using ARKs) or Datacite (the one used by DOIs)
+
+Please note that the example cannot be used because the URL isn't a valid one!
 ### Profile ERC
 This profile requires 4 values, other can be added but won't show up!
 
@@ -46,13 +48,13 @@ erc.what = $3
 erc.when = $4
 ```
 ### Profile Datacite
-DataCite is a bit more complex, but here's a simple case:
+DataCite is a bit more complex, but here's a simple case with what I think to be the minimum requirement:
 ```
-"Smith, John",This is Data 1,Incipit,2020,Text,https://example.org
-"Smith, John",This is Data 2,Incipit,2020,Text,https://example.org
-"Smith, John",This is Data 3,Incipit,2020,Text,https://example.org
-"Smith, John",This is Data 4,Incipit,2020,Text,https://example.org
-"Smith, John",This is Data 5,Incipit,2020,Text,https://example.org
+"Smith, John",Minting DOIs 1,Incipit,2020,Text,https://example1.org
+"Smith, Jake",Minting DOIs 2,Incipit,2020,Text,https://example2.org
+"Smith, Jane",Minting DOIs 3,Incipit,2020,Text,https://example3.org
+"Smith, Will",Minting DOIs 4,Incipit,2020,Text,https://example4.org
+"Smith, Dave",Minting DOIs 5,Incipit,2020,Text,https://example5.org
 ```
 ```
 _profile = datacite
@@ -63,3 +65,12 @@ datacite.publicationyear = $4
 datacite.resourcetype = $5
 _target = $6
 ```
+The name is inside "" in the CSV because Datacite require the format: `Last Name, First Name` which might confuse the CSV.
+
+You can alternatively do the following:
+
+CSV   : 
+`Smith,John,Other Data`
+
+Mapping : 
+`datacite.creator = $1, $2`
