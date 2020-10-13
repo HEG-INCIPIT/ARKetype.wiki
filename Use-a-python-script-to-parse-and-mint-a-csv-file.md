@@ -3,7 +3,7 @@
 - Python 2.7
 - The script file [here](https://github.com/HEG-INCIPIT/ezid-client-tools/blob/heg/batch-register.py). Make sure to get the script from the heg branch!
 - A CSV file containing datas
-- A mapping file (Described below)
+- A mapping file (Described [below](#mapping-file))
 
 ## The Command
 ```bash
