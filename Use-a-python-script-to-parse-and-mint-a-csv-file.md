@@ -69,7 +69,7 @@ datacite.publicationyear = $4
 datacite.resourcetype = $5
 _target = $6
 ```
-The name is inside "" in the CSV because Datacite require the format: `Last Name, First Name` which might confuse the CSV.
+The name is inside "" in the CSV because Datacite require the format: `Last Name, First Name` which might confuse the CSV format.
 
 You can alternatively do the following:
 
@@ -79,4 +79,4 @@ CSV   :
 Mapping : 
 `datacite.creator = $1, $2`
 
-⚠ Datacite contains a lot more value that can be used but I haven't been able to explore them all yet!
+⚠ Datacite contains a lot more values that can be used but I haven't been able to explore them all yet!
