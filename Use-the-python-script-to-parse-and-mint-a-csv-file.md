@@ -1,7 +1,7 @@
 # Python Script to mint CSV File
-## Requirement
+## Requirements
 - Python 2.7
-- The script file https://github.com/HEG-INCIPIT/ezid-client-tools/blob/heg/batch-register.py
+- The script file [here](https://github.com/HEG-INCIPIT/ezid-client-tools/blob/heg/batch-register.py). Make sure to get the script from the heg branch!
 - A CSV file containing datas
 - A mapping file (Described below)
 
@@ -10,9 +10,9 @@
 python batch-register.py -c <USER> -s <SHOULDER> <OPERATION> <MAPPING> <CSV>
 ```
 ### Parameters
--c \<USER\>: User on the interface, currently, the only one usable is called **apitest**
+-c \<USER\>: User on the interface. Currently, the only one usable is called **apitest**
 
--s \<SHOULDER\>: Adding the shoulder, example: ark:/99999/def32
+-s \<SHOULDER\>: The shoulder you want to mint on, for example: ark:/99999/def32
 
 \<OPERATION\>: create, mint or update
 
@@ -20,7 +20,7 @@ python batch-register.py -c <USER> -s <SHOULDER> <OPERATION> <MAPPING> <CSV>
 
 \<CSV\>: Path to the CSV file
 
-### Example
+### Usage Example
 ```bash
 python batch-register.py -c apitest -s ark:/99999/dd20 mint /path/to/my/mapping/file /path/to/my/csv/file
 ```
@@ -46,3 +46,4 @@ erc.what = $3
 erc.when = $4
 ```
 ### Profile Datacite
+*Not Currently Working*
