@@ -12,7 +12,8 @@ python batch-register.py -c <USER> -s <SHOULDER> <OPERATION> <MAPPING> <CSV>
 ### Parameters
 -c \<USER\>: User on the interface. Currently, the only one usable is called **apitest**
 
--s \<SHOULDER\>: The shoulder you want to mint on, for example: ark:/99999/def32
+-s \<SHOULDER\>: The shoulder you want to mint on, for example
+  - The current only one that works with apitest is ark:/99999/fk3
 
 \<OPERATION\>: create, mint or update 
 
