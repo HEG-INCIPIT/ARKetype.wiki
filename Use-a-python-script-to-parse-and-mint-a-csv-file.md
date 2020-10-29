@@ -28,7 +28,7 @@ python batch-register.py -c <USER> -s <SHOULDER> <OPERATION> <MAPPING> <CSV>
 
 ### Usage Example
 ```bash
-python batch-register.py -c heg -s ark:/99999/dd20 mint /path/to/my/mapping/file /path/to/my/csv/file
+python batch-register.py -c heg -s ark:/99999/fk3 mint /path/to/my/mapping/file /path/to/my/csv/file
 ```
 ## Mapping file
 The mapping file can currently gets 2 profile, ERC (the one by default when using ARKs) or Datacite (the one used by DOIs)
