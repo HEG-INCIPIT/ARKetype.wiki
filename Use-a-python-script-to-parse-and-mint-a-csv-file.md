@@ -11,7 +11,7 @@
 python batch-register.py -c <USER> -s <SHOULDER> <OPERATION> <MAPPING> <CSV>
 ```
 ### Parameters
--c \<USER\>: User on the interface. Currently, the only one usable is called **apitest**
+-c \<USER\>: User on the interface. Currently, the only one usable is called **heg**
 
 -s \<SHOULDER\>: The shoulder you want to mint on, for example
   - The current only one that works with apitest is **ark:/99999/fk3**
@@ -28,7 +28,7 @@ python batch-register.py -c <USER> -s <SHOULDER> <OPERATION> <MAPPING> <CSV>
 
 ### Usage Example
 ```bash
-python batch-register.py -c apitest -s ark:/99999/dd20 mint /path/to/my/mapping/file /path/to/my/csv/file
+python batch-register.py -c heg -s ark:/99999/dd20 mint /path/to/my/mapping/file /path/to/my/csv/file
 ```
 ## Mapping file
 The mapping file can currently gets 2 profile, ERC (the one by default when using ARKs) or Datacite (the one used by DOIs)
