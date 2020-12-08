@@ -2,7 +2,7 @@
 **Tested on Linux only**
 ## Preparation
 1. Install PHP, Apache, Mysql, PHPMyAdmin and make sure everything works.
-   1. You may need to install like rewrite and proxy other mods if they are there from the beginning!
+   1. You may need to install and enable rewrite, proxy and proxy_http if they are there from the beginning! (`a2enmod name`)
 2. Clone the repo on a location
 3. Use the following command
     ```
@@ -47,7 +47,9 @@ bash -c '
 1. You need to close and reopen your terminal or ssh session
 1. When relogged, return to the ezid "cloned" folder and use `django-admin migrate` to create the database
    1. If needed, use `django-admin migrate --database=search` as well
+1. Import a backup
+1. Create a vhost for incipit
 1. copy, paste, rename and edit the incipit.service.dist form the linux folder into the systemd folder of your system (usually at /etc/systemd/system) 
   1. Use `systemctl enable incipit` to make incipit run even after a reboot or use `systemctl start incipit` to manually restart it
-1. Import back a backup
-1. Create a vhost for incipit
+
+If everything is good, you should be able to start the service !
