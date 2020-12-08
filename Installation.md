@@ -31,7 +31,7 @@ bash -c '
 1. Wherever you want, use this `mkdir -p ezid/{logs,backup,download/public}` to setup the default folders
 1. in the folder folder, create an empty transaction.log file
 1. Inside the ezid folder, clone the repo with this `git clone -b heg git@github.com:HEG-INCIPIT/Incipit.git ezid` (use the https if you want)
-1. Inside the new folder, clone the info pages with git clone -b heg git@github.com:HEG-INCIPIT/ezid-info-pages.git templates/info`
+1. Inside the new folder, clone the info pages with `git clone -b heg git@github.com:HEG-INCIPIT/ezid-info-pages.git templates/info`
 
 ## Setting up
 1. Copy the following to the bashrc of the user running the software: 
@@ -49,4 +49,5 @@ bash -c '
    1. If needed, use `django-admin migrate --database=search` as well
 1. copy, paste, rename and edit the incipit.service.dist form the linux folder into the systemd folder of your system (usually at /etc/systemd/system) 
   1. Use `systemctl enable incipit` to make incipit run even after a reboot or use `systemctl start incipit` to manually restart it
+1. Import back a backup
 1. Create a vhost for incipit
