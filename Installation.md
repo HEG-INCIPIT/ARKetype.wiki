@@ -35,11 +35,18 @@ bash -c '
 
 ## Setting up
 1. Copy the following to the bashrc of the user running the software: 
-```bash
-# EZID PARAMS
-PYTHONPATH="{PATH/TO/CLONED/REPO}:{PATH/TO/CLONED/REPO/code"; export PYTHONPATH
-export DJANGO_SETTINGS_MODULE='settings.hegenv'
-```
-    1. You may need to close and reopen your terminal or ssh session at this point
+    ```bash
+    # EZID PARAMS
+    PYTHONPATH="{PATH/TO/CLONED/REPO}:{PATH/TO/CLONED/REPO/code"; export PYTHONPATH
+    export DJANGO_SETTINGS_MODULE='settings.hegenv'
+    ```
 1. In the settigns folder, create the credentials file missing
+1. Create the user and database on phpmyadminw ith the credentials from the created file-
+1. Install the python requirements by using `pip install -r requirements.txt` inside the ezid cloned folder
+1. Now, use this pip install mysqlclient` to install mysql for python
+1. You need to close and reopen your terminal or ssh session
+1. When relogged, return to the ezid "cloned" folder and use `django-admin migrate` to create the database
+   1. If needed, use `django-admin migrate --database=search` as well
 1. copy, paste, rename and edit the incipit.service.dist form the linux folder into the systemd folder of your system (usually at /etc/systemd/system) 
+  1. Use `systemctl enable incipit` to make incipit run even after a reboot or use `systemctl start incipit` to manually restart it
+1. Create a vhost for incipit
