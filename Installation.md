@@ -1,6 +1,6 @@
 # Installation process for Incipit
 **Tested on Linux only**
-
+## Preparation
 1. Install PHP, Apache, Mysql, PHPMyAdmin and make sure everything works.
    1. You may need to install like rewrite and proxy other mods if they are there from the beginning!
 2. Clone the repo on a location
@@ -25,3 +25,21 @@ bash -c '
     pip install --upgrade pip
 '
 ```
+
+
+## Folder and cloning
+1. Wherever you want, use this `mkdir -p ezid/{logs,backup,download/public}` to setup the default folders
+1. in the folder folder, create an empty transaction.log file
+1. Inside the ezid folder, clone the repo with this `git clone -b heg git@github.com:HEG-INCIPIT/Incipit.git ezid` (use the https if you want)
+1. Inside the new folder, clone the info pages with git clone -b heg git@github.com:HEG-INCIPIT/ezid-info-pages.git templates/info`
+
+## Setting up
+1. Copy the following to the bashrc of the user running the software: 
+```bash
+# EZID PARAMS
+PYTHONPATH="{PATH/TO/CLONED/REPO}:{PATH/TO/CLONED/REPO/code"; export PYTHONPATH
+export DJANGO_SETTINGS_MODULE='settings.hegenv'
+```
+    1. You may need to close and reopen your terminal or ssh session at this point
+1. In the settigns folder, create the credentials file missing
+1. copy, paste, rename and edit the incipit.service.dist form the linux folder into the systemd folder of your system (usually at /etc/systemd/system) 
