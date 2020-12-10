@@ -4,8 +4,7 @@
 1. Install PHP, Apache, Mysql, PHPMyAdmin and make sure everything works.
    1. You may need to install and enable rewrite, proxy and proxy_http if they aren't there from the beginning! (`a2enmod name`)
 2. Clone the repo on a location
-3. Use the following command
-    ```
+3. Install the following package via apt(or other package manager)    ```
     build-essential llvm make python2-dev python-openssl python-setuptools bash curl wget git xz-utils libbz2-dev libc6-dev libdb-dev libedit-dev libffi-dev libgdbm-dev liblzma-dev libmariadbclient-dev libncurses5-dev libncursesw5-dev libreadline-dev libsqlite3-dev libssl-dev libz-dev tk-dev zlib1g zlib1g-dev
 
 1. Install PyEnv by running the following:
