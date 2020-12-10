@@ -11,6 +11,7 @@
 curl https://pyenv.run | bash
 ```
 If requested, add the lines to your bashrc file
+1. Use the following command next
 ```bash 
 bash -c '
     pyver=2.7.17
