@@ -2,7 +2,7 @@
 **Tested on Linux only**
 ## Preparation
 1. Install PHP, Apache, Mysql, PHPMyAdmin and make sure everything works.
-   1. You may need to install and enable rewrite, proxy and proxy_http if they are there from the beginning! (`a2enmod name`)
+   1. You may need to install and enable rewrite, proxy and proxy_http if they aren't there from the beginning! (`a2enmod name`)
 2. Clone the repo on a location
 3. Use the following command
     ```
