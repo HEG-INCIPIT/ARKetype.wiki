@@ -41,7 +41,7 @@ This page explains how to upgrade from the old version (heg branch) to the newer
         zlib1g \
         zlib1g-dev \
         \
-        sqlite3 \'
+        sqlite3'
 
 4. Install the new requirements `pip -r requirements.txt`
 5. ```bash
