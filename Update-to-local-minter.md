@@ -30,7 +30,7 @@ This page explains how to upgrade from the old version (heg branch) to the newer
         libffi-dev \
         libgdbm-dev \
         liblzma-dev \
-        libmariadbclient-dev
+        libmariadbclient-dev \
         libncurses5-dev \
         libncursesw5-dev \
         libreadline-dev \
