@@ -13,7 +13,6 @@ This page explains how to upgrade from the old version (heg branch) to the newer
         llvm \
         make \
         \
-        python2-dev \
         python-openssl \
         python-setuptools \
         \
