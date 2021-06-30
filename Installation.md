@@ -1,7 +1,7 @@
 # Installation
 **Tested on Ubuntu / Debian only**
 
-**This was tested for the version as of June 23th,2021**
+**This was tested for the version as of June 23th,2021 ([Commit 879e5f1](https://github.com/HEG-INCIPIT/ARKetype/commit/879e5f1e827dca1f36c6926169eb98c782337fa4))**
 
 ## CLI Packages
 1. Install PHP, Apache, Mysql, PHPMyAdmin and make sure everything works.
