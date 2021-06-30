@@ -29,7 +29,7 @@
 
    1. Inside the **logs** folder, create an empty transaction.log file
    1. Inside the **ezid** folder, clone the repo with this
-      > git clone -b heg git@github.com:HEG-INCIPIT/Incipit.git incipit
+      > git clone -b heg git@github.com:HEG-INCIPIT/ARKetype.git incipit
 
       (use the https if you want)
    1. Inside the **incipit** folder, clone the info pages with
@@ -49,12 +49,12 @@
 1. Install the python requirements
    > pip install -r requirements.txt
 
-   If it fails, comment the mysql and MySQL-python packagea from the file and install it manually with
+   If it fails, comment the mysql, mysqlclient and MySQL-python packages from the file and install it manually with
    > pip install mysqlclient
 
    Rerun the previous command afterward
 1. You need to close and reopen your terminal or ssh session
-1. When relogged, return to the **incipit** folder and use the following commands
+1. When relogged, return to the **incipit** folder and use the following commands to install the databases and add to it some dummy contents
    ```bash
    ./manage.py migrate
    ./manage.py migrate --database=search
@@ -64,10 +64,11 @@
 1. Run `django-admin shoulder-merge-master` to add the shoulders from the master file to the system database
 1. Run `django-admin diag-create-missing-minters` to create the minters for all shoulders
    If needed, activate all shoulders one by one with `django-admin shoulder-activate <shoulder name>`
-1. Run `django-admin runserver` to make sure the webste is up.
+1. Run `django-admin runserver` to make sure the website is up.
 1. copy, paste, rename and edit the incipit.service.dist form the linux folder into the systemd folder of your system (usually at /etc/systemd/system)
-  1. Use `systemctl enable incipit` to make incipit run even after a reboot or use `systemctl start incipit` to manually restart it
-1. Edit the backup.sh.dist file to correspond with the env and crontab it.
-1. If necessary, import a backup of the mysql database and the minters
+  1. Use `systemctl enable incipit` to make incipit run at startup or use `systemctl start incipit` to manually start it
+1. Edit the backup.sh.dist file to correspond with the env and crontab the file.
+1. If necessary, import a backup of the mysql and the minters databases
 1. Create a vhost for incipit
+
 If everything is good, you should be able to start the service !
