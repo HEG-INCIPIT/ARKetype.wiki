@@ -22,7 +22,7 @@
 
    If requested, add the output lines to your .bashrc or .profile file
 1. Use the following command next to install the proper python version
-   > bash -c 'pyver=2.7.17;venv=ezid_${pyver};export CONFIGURE_OPTS=--enable-shared;export CFLAGS=-O2;pyenv install ${pyver};pyenv virtualenv ${pyver} ${venv};pyenv global ${venv};pip install --upgrade pip'
+   > bash -c 'pyver=2.7.17;venv=ezid_\$\{pyver\};export CONFIGURE_OPTS=--enable-shared;export CFLAGS=-O2;pyenv install \$\{pyver\};pyenv virtualenv \${\pyver\} \$\{venv\};pyenv global \$\{venv\};pip install --upgrade pip'
 
 ## Folder and cloning
    1. Wherever you want, use `mkdir -p ezid/{logs,backup,download/public}` to setup the default folders required by the app
